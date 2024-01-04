@@ -4,7 +4,7 @@
 </head>
 <body>
     <div id="sidebar">
-        <h1>📮I Write You</h1>
+        <h1><a href="/likelion-plus/i-write-you/wiki">📮I Write You 소개</h1>
         <ul>
             <li><a href="/likelion-plus/i-write-you/wiki">Home</a></li>
             <li><a href="#">About</a></li>
