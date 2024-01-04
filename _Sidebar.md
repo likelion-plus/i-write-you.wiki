@@ -6,7 +6,7 @@
     <div id="sidebar">
         <h1>📮I Write You</h1>
         <ul>
-            <li><a href="/home">Home</a></li>
+            <li><a href="/likelion-plus/i-write-you/wiki">Home</a></li>
             <li><a href="#">About</a></li>
             <li><a href="#">Contact</a></li>
             <li><a href="#">Help</a></li>
