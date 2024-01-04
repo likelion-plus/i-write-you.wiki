@@ -13,7 +13,6 @@
         <ul>
          <li><a href="/likelion-plus/i-write-you/wiki/📖-1주차">📖 1주차</a></li>
         </ul>
-
         <h2>📘Recoil + Supabase 스터디</h2>
         <ul>
          <li><a href="/likelion-plus/i-write-you/wiki/📆Recoil---Supabase-스터디-모임-일정">📆Recoil + Supabase 스터디 모임 일정</a></li>
