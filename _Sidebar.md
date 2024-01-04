@@ -5,9 +5,11 @@
 <body>
     <div id="sidebar">
         <h1><a href="/likelion-plus/i-write-you/wiki">📮I Write You 소개</h1>
-        <h2>🛠️ Role</h2>
+        <h2>💡 Role</h2>
         <ul>
-         <li><a href="/likelion-plus/i-write-you/wiki/📖-1주차">📖 1주차</a></li>
+         <li><a href="/likelion-plus/i-write-you/wiki/💡Code-Convention">💡Code Convention</a></li>
+         <li><a href="/likelion-plus/i-write-you/wiki/💡Commit-Convention">💡Commit Convention</a></li>
+         <li><a href="/likelion-plus/i-write-you/wiki/💡Type-Convention">💡Type Convention</a></li>
         </ul>
         <h2>✏️스프린트 회의 기록</h2>
         <ul>
