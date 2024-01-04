@@ -4,9 +4,9 @@
 </head>
 <body>
     <div id="sidebar">
-<h1>📮I Write You</h1>
+        <h1>📮I Write You</h1>
         <ul>
-            <li><a href="#">Home</a></li>
+            <li><a href="/home">Home</a></li>
             <li><a href="#">About</a></li>
             <li><a href="#">Contact</a></li>
             <li><a href="#">Help</a></li>
