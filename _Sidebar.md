@@ -17,7 +17,7 @@
         </ul>
         <h2>📘Recoil + Supabase 스터디</h2>
         <ul>
-         <li><a href="/likelion-plus/i-write-you/wiki/📆Recoil---Supabase-스터디-모임-일정">📆Recoil   Supabase    Emotion 스터디 모임 일정</a></li>
+         <li><a href="/likelion-plus/i-write-you/wiki/📆Recoil---Supabase---Emotion-스터디-모임-일정">📆Recoil + Supabase + Emotion 스터디 일정</a></li>
         </ul>
     </div>
     <div id="main-content">
