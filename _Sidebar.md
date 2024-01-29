@@ -13,7 +13,8 @@
         </ul>
         <h2>✏️스프린트 회의 기록</h2>
         <ul>
-         <li><a href="/likelion-plus/i-write-you/wiki/📖-1주차">📖 1주차</a></li>
+         <li><a href="/likelion-plus/i-write-you/wiki/📖-4주차">📖 4주차</a></li>
+<li><a href="/likelion-plus/i-write-you/wiki/📖-5주차">📖 5주차</a></li>
         </ul>
         <h2>📘Recoil + Supabase + Emotion 스터디</h2>
         <ul>
